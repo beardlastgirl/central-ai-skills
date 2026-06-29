@@ -1,2 +1,4 @@
-# central-ai-skills
-Local registry and curation pipeline for discovering, evaluating, and installing AI skill repositories from external sources (e.g., VoltAgent's awesome-agent-skills) into a normalized workspace.
+# Skills Directory
+
+This directory contains the canonical installed skill tree managed by SkillSync.
+For the current registry layout, state files, and policy notes, see [../readme.md](../readme.md).
